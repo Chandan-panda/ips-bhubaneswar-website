@@ -21,13 +21,13 @@ export const INSTITUTE = {
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=C-16+HIG+BDA+Duplex+Baramunda+Bhubaneswar+751003",
   fees: {
-    totalInclusive: 20000,
-    totalFormatted: "₹20,000",
+    totalInclusive: 25000,
+    totalFormatted: "₹25,000",
     admissionComponent: 5000,
     admissionFormatted: "₹5,000",
-    tuitionBalance: 15000,
-    tuitionBalanceFormatted: "₹15,000",
-    note: "Total fee of ₹20,000 per course is inclusive of the ₹5,000 admission fee.",
+    tuitionBalance: 20000,
+    tuitionBalanceFormatted: "₹20,000",
+    note: "Total fee is ₹25,000 per course (₹5,000 admission fee + ₹20,000 course fee).",
     installmentNote:
       "Confirm exact installment schedule, examination fees (if any), and refund policy directly with the Admissions Desk during counselling.",
   },
@@ -102,7 +102,7 @@ export const INSTITUTE = {
       step: "02",
       title: "Academic Counselling",
       detail:
-        "Our Baramunda admissions desk calls to clarify syllabus, eligibility, ₹20,000 fee structure, and batch timings.",
+        "Our Baramunda admissions desk calls to clarify syllabus, eligibility, the ₹25,000 fee structure, and batch timings.",
     },
     {
       step: "03",
@@ -114,13 +114,13 @@ export const INSTITUTE = {
       step: "04",
       title: "Seat Confirmation",
       detail:
-        "Complete the physical admission form and remit the ₹5,000 admission fee (adjusted inside the ₹20,000 total fee).",
+        "Complete the physical admission form and pay the ₹5,000 admission fee (plus ₹20,000 course fee payable as per schedule).",
     },
   ],
   faqs: [
     {
       q: "What is the total fee for each 1-year course?",
-      a: "The total course fee is ₹20,000 for each programme, which is inclusive of the ₹5,000 admission fee (leaving ₹15,000 balance). Please confirm installment schedules and any applicable exam or uniform costs with the Admissions Desk before enrolment.",
+      a: "The total fee is ₹25,000 for each programme — consisting of a ₹5,000 admission fee plus a ₹20,000 course fee. Please confirm installment schedules and any applicable exam or uniform costs with the Admissions Desk before enrolment.",
     },
     {
       q: "Who is eligible to apply for these courses?",

@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     template: `%s | ${INSTITUTE.shortName} Bhubaneswar`,
   },
   description:
-    "1-year career-focused paramedical training in Medical Laboratory Technology (MLT), Physiotherapy, and Nursing (GDA) at Baramunda, Bhubaneswar, Odisha. Run by Odisha Teacher's Education and Training Trust. Total fee ₹20,000 (inclusive of admission fee).",
+    "1-year career-focused paramedical training in Medical Laboratory Technology (MLT), Physiotherapy, and Nursing (GDA) at Baramunda, Bhubaneswar, Odisha. Run by Odisha Teacher's Education and Training Trust. Total fee ₹25,000 (₹5,000 admission + ₹20,000 course fee).",
   keywords: [
     "Institute of Paramedical Science Bhubaneswar",
     "paramedical courses Bhubaneswar",
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     siteName: INSTITUTE.name,
     title: `${INSTITUTE.name} — Bhubaneswar, Odisha`,
     description:
-      "Three 1-year foundational healthcare programmes: Medical Laboratory Technology, Physiotherapy & Nursing (GDA). Total fee ₹20,000 inclusive.",
+      "Three 1-year foundational healthcare programmes: Medical Laboratory Technology, Physiotherapy & Nursing (GDA). Total fee ₹25,000 (₹5,000 admission + ₹20,000 course).",
   },
   twitter: {
     card: "summary_large_image",

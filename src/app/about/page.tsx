@@ -91,10 +91,10 @@ export default function AboutPage() {
                     01 · Transparent Commitments
                   </h3>
                   <p className="mt-1.5 text-[14px] leading-relaxed text-ink-muted">
-                    One clear ₹20,000 fee per course (inclusive of the ₹5,000
-                    admission fee). We communicate course scope honestly and
-                    encourage families to review awarding-body details before
-                    enrolment.
+                    One clear ₹25,000 fee per course (₹5,000 admission fee +
+                    ₹20,000 course fee). We communicate course scope honestly
+                    and encourage families to review awarding-body details
+                    before enrolment.
                   </p>
                 </div>
                 <div className="py-5">

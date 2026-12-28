@@ -55,9 +55,10 @@ export default function DisclaimerPage() {
             </h2>
             <p className="mt-2">
               The published total fee is {INSTITUTE.fees.totalFormatted} per
-              course, inclusive of the {INSTITUTE.fees.admissionFormatted}{" "}
-              admission fee. Hospital, diagnostic laboratory, or rehabilitation
-              clinical exposure is provided only where formally arranged.
+              course ({INSTITUTE.fees.admissionFormatted} admission fee +{" "}
+              {INSTITUTE.fees.tuitionBalanceFormatted} course fee). Hospital,
+              diagnostic laboratory, or rehabilitation clinical exposure is
+              provided only where formally arranged.
               Installment terms, refund policies, and any separate examination
               charges must be confirmed in writing at the time of admission.
             </p>

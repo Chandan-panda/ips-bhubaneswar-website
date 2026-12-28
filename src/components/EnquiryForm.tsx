@@ -337,7 +337,7 @@ export function EnquiryForm({
           >
             {COURSES.map((c) => (
               <option key={c.slug} value={c.slug}>
-                {c.name} (1 Year · ₹20,000)
+                {c.name} (1 Year · ₹25,000)
               </option>
             ))}
           </select>

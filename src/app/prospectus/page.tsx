@@ -88,10 +88,10 @@ export default function ProspectusPage() {
                 Total Fee (Each)
               </p>
               <p className="mt-1 font-serif text-[22px] font-semibold text-navy tabular-nums">
-                ₹20,000 Inclusive
+                ₹25,000 Total
               </p>
               <p className="text-[12px] text-ink-muted">
-                Includes ₹5,000 admission fee
+                ₹5,000 admission + ₹20,000 course
               </p>
             </div>
             <div className="border-l-2 border-gold pl-4">
@@ -179,7 +179,7 @@ export default function ProspectusPage() {
                   </h3>
                 </div>
                 <p className="text-[13px] font-medium text-ink-muted tabular-nums">
-                  {course.duration} · {course.totalFee} Inclusive
+                  {course.duration} · {course.totalFee} Total
                 </p>
               </div>
               <p className="mt-2 text-[14px] text-ink-muted">

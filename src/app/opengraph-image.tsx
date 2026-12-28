@@ -84,7 +84,7 @@ export default function OpenGraphImage() {
           }}
         >
           <span style={{ color: "#D9A426", fontWeight: 700 }}>
-            Total Fee: ₹20,000 Inclusive · 10th / +2 Eligible
+            Total Fee: ₹25,000 (₹5,000 Adm. + ₹20,000 Course) · 10th / +2 Eligible
           </span>
           <span style={{ color: "#FFFFFF" }}>{INSTITUTE.phoneDisplay}</span>
         </div>

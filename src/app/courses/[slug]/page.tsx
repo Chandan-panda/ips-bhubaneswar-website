@@ -30,7 +30,7 @@ export async function generateMetadata({
   if (!course) return {};
   return {
     title: `${course.name} Course in Bhubaneswar`,
-    description: `${course.summary} Duration: ${course.duration}. Eligibility: ${course.eligibility}. Total fee: ${course.totalFee} (inclusive of ₹5,000 admission fee).`,
+    description: `${course.summary} Duration: ${course.duration}. Eligibility: ${course.eligibility}. Total fee: ${course.totalFee} (₹5,000 admission fee + ₹20,000 course fee).`,
   };
 }
 
@@ -114,7 +114,7 @@ export default async function CourseDetailPage({
                     Total Fee
                   </dt>
                   <dd className="mt-1 font-serif text-[20px] font-semibold text-navy sm:text-[22px]">
-                    ₹20,000
+                    ₹25,000
                   </dd>
                 </div>
                 <div>
@@ -334,7 +334,7 @@ export default async function CourseDetailPage({
                       {other.name}
                     </h3>
                     <p className="mt-1 text-[13px] text-ink-muted">
-                      {other.duration} · {other.totalFee} inclusive
+                      {other.duration} · {other.totalFee} total
                     </p>
                   </div>
                   <ArrowRight

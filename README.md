@@ -54,7 +54,7 @@ npm run dev
 ```
 
 ### 5. Swapping Campus Photography
-Once real campus, lab, and faculty photos are available, update the URLs in `src/data/assets.ts` and `src/data/courses.ts`.
+Bespoke editorial imagery is stored locally under `public/images/` (`hero-campus.jpg`, `campus-ward.jpg`, `course-mlt.jpg`, `course-physio.jpg`, `course-gda.jpg`). Once real campus, lab, and faculty photos are available, replace those files or update paths in `src/data/assets.ts` and `src/data/courses.ts`.
 
 ### 6. Logo Asset Regeneration
 If `logo.png` is ever replaced, rerun:

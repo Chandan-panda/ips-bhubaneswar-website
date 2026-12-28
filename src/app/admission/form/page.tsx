@@ -230,16 +230,16 @@ export default function PrintableAdmissionFormPage() {
                   <strong className="text-navy">Rs. 5,000</strong>
                 </div>
                 <div className="flex justify-between">
-                  <span>Balance Course Fee:</span>
-                  <strong className="text-navy">Rs. 15,000</strong>
+                  <span>Course Fee:</span>
+                  <strong className="text-navy">Rs. 20,000</strong>
                 </div>
                 <div className="flex justify-between border-t border-navy/30 pt-1.5 font-bold text-navy">
-                  <span>Total Fee (Inclusive):</span>
-                  <span>Rs. 20,000</span>
+                  <span>Total Payable:</span>
+                  <span>Rs. 25,000</span>
                 </div>
               </div>
               <p className="mt-2 text-[11px] text-ink-muted">
-                Inclusive of ₹5,000 admission fee.
+                Rs. 5,000 admission fee + Rs. 20,000 course fee.
               </p>
             </div>
           </div>

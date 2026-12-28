@@ -8,13 +8,13 @@ export const SITE_ASSETS = {
     height: 512,
   },
   heroImage: {
-    src: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=85",
-    alt: "Healthcare education and clinical skills preparation",
+    src: "/images/hero-campus.jpg",
+    alt: "Faculty instructor guiding paramedical students with a microscope and anatomical model in a sunlit laboratory",
     caption: "Foundational healthcare training · Baramunda, Bhubaneswar",
   },
   campusImage: {
-    src: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1400&q=85",
-    alt: "Modern clinical environment representing hospital ward standards",
+    src: "/images/campus-ward.jpg",
+    alt: "Sunlit paramedical institute corridor opening into a clean teaching ward with training beds and diagnostic carts",
     caption: "Preparing learners for disciplined, patient-first hospital and laboratory environments.",
   },
 } as const;

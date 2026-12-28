@@ -9,7 +9,7 @@ import type { EnquiryInput } from "@/lib/validation";
 export const metadata: Metadata = {
   title: "Admissions & Fee Structure",
   description:
-    "Apply or request a free counselling callback for 1-year paramedical courses in Bhubaneswar. Total fee ₹20,000 inclusive of ₹5,000 admission fee.",
+    "Apply or request a free counselling callback for 1-year paramedical courses in Bhubaneswar. Total fee ₹25,000 (₹5,000 admission fee + ₹20,000 course fee).",
 };
 
 export default async function AdmissionPage({
@@ -68,13 +68,13 @@ export default async function AdmissionPage({
                   </dd>
                 </div>
                 <div className="flex justify-between py-3">
-                  <dt className="text-ink-muted">Remaining Course Fee</dt>
+                  <dt className="text-ink-muted">Course Fee</dt>
                   <dd className="font-semibold text-navy">
                     {INSTITUTE.fees.tuitionBalanceFormatted}
                   </dd>
                 </div>
                 <div className="flex justify-between pt-3 text-[16px]">
-                  <dt className="font-semibold text-navy">Total Inclusive</dt>
+                  <dt className="font-semibold text-navy">Total Payable</dt>
                   <dd className="font-serif text-[22px] font-semibold text-navy">
                     {INSTITUTE.fees.totalFormatted}
                   </dd>

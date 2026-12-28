@@ -41,17 +41,16 @@ export const COURSES: Course[] = [
     subtitle: "Diagnostics, Pathology & Safe Lab Practice",
     duration: "1 Year (12 Months)",
     eligibility: "10th or +2 Pass",
-    totalFee: "₹20,000",
+    totalFee: "₹25,000",
     summary:
       "Structured foundational training in human anatomy, pathology, microbiology, clinical biochemistry, specimen handling, microscopy, and biosafety.",
     overview:
       "Diagnostic laboratories rely on disciplined, detail-oriented support technicians to handle specimens cleanly, maintain calibrated equipment, and record accurate observations. This 1-year foundation covers core biomedical theory alongside guided lab demonstrations and quality-control documentation.",
     scopeNote:
       "Prepares learners for supervised diagnostic laboratory support roles. Does not grant a licence to independently run a pathology laboratory or sign diagnostic reports.",
-    image:
-      "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=1200&q=85",
+    image: "/images/course-mlt.jpg",
     imageAlt:
-      "Medical laboratory student working carefully with a microscope and test specimens",
+      "Indian MLT student using a micropipette with glass specimen tubes beside an optical microscope",
     theoryUnits: [
       {
         number: 1,
@@ -186,17 +185,16 @@ export const COURSES: Course[] = [
     subtitle: "Rehabilitation Support & Movement Science",
     duration: "1 Year (12 Months)",
     eligibility: "10th or +2 Pass",
-    totalFee: "₹20,000",
+    totalFee: "₹25,000",
     summary:
       "Core grounding in musculoskeletal anatomy, exercise therapy, electrotherapy principles, orthopaedic and neurological rehabilitation assistance.",
     overview:
       "Rehabilitation departments and orthopaedic clinics depend on trained assistants who understand safe patient positioning, movement precautions, and therapeutic equipment care. This 1-year curriculum pairs human movement fundamentals with hands-on demonstrations under supervision.",
     scopeNote:
       "Prepares learners to assist qualified physiotherapists in rehabilitation settings. Does not grant a licence for independent clinical diagnosis or autonomous physiotherapy practice.",
-    image:
-      "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=85",
+    image: "/images/course-physio.jpg",
     imageAlt:
-      "Rehabilitation and physiotherapy training session demonstrating assisted mobility",
+      "Indian physiotherapy instructor demonstrating shoulder range-of-motion rehabilitation support in a sunlit room",
     theoryUnits: [
       {
         number: 1,
@@ -350,17 +348,16 @@ export const COURSES: Course[] = [
     subtitle: "General Duty Assistant & Patient Care",
     duration: "1 Year (12 Months)",
     eligibility: "10th or +2 Pass",
-    totalFee: "₹20,000",
+    totalFee: "₹25,000",
     summary:
       "Practical training in bedside patient care, vital-sign monitoring, infection prevention, first aid response, nutrition support, and ward assistance.",
     overview:
       "General Duty Assistants form the compassionate backbone of hospital wards and care homes, ensuring patient comfort, hygiene, safety, and timely escalation to nursing staff. This 1-year programme builds reliable bedside habits, ethical conduct, and infection-control discipline.",
     scopeNote:
       "A GDA assists qualified nursing and medical professionals. Independent diagnosis, prescribing medicines, invasive procedures, and independent clinical treatment are strictly outside the GDA scope.",
-    image:
-      "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1200&q=85",
+    image: "/images/course-gda.jpg",
     imageAlt:
-      "Healthcare assistant supporting patient comfort and bedside monitoring in a clinic",
+      "Indian General Duty Assistant student practicing blood pressure monitoring with a stethoscope in a sunlit training ward",
     theoryUnits: [
       {
         number: 1,

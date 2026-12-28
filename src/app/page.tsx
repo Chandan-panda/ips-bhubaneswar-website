@@ -130,7 +130,7 @@ export default function HomePage() {
                     Total Fee
                   </dt>
                   <dd className="mt-1 font-serif text-[22px] font-semibold text-navy tabular-nums sm:text-[26px]">
-                    ₹20,000
+                    ₹25,000
                   </dd>
                 </div>
                 <div className="pl-4">
@@ -144,8 +144,8 @@ export default function HomePage() {
               </dl>
 
               <p className="mt-3 text-[12px] text-ink-muted">
-                Total fee ₹20,000 per course is inclusive of the ₹5,000
-                admission fee.
+                ₹5,000 admission fee + ₹20,000 course fee (₹25,000 total per
+                course).
               </p>
 
               {/* Primary CTAs */}
@@ -286,7 +286,7 @@ export default function HomePage() {
                         <strong className="font-semibold text-navy">
                           Fee:
                         </strong>{" "}
-                        {course.totalFee} (inclusive)
+                        {course.totalFee} total
                       </span>
                       <span>
                         <strong className="font-semibold text-navy">
@@ -364,9 +364,9 @@ export default function HomePage() {
                     Honest Scope &amp; Transparent Fees
                   </dt>
                   <dd className="mt-1 text-[14px] text-ink-muted">
-                    One straightforward fee of ₹20,000 per course (inclusive of
-                    the ₹5,000 admission fee) — no misleading promises or hidden
-                    claims.
+                    One straightforward fee of ₹25,000 per course (₹5,000
+                    admission fee + ₹20,000 course fee) — no misleading
+                    promises or hidden claims.
                   </dd>
                 </div>
                 <div>
@@ -471,9 +471,9 @@ export default function HomePage() {
                     </tr>
                     <tr>
                       <td className="px-5 py-4 text-ink">
-                        Remaining Course Fee
+                        Course Fee
                         <span className="block text-[12px] text-ink-muted">
-                          Balance of the ₹20,000 total course fee
+                          1-year theory, practical &amp; guided training fee
                         </span>
                       </td>
                       <td className="px-5 py-4 text-right font-semibold text-navy">
@@ -482,7 +482,7 @@ export default function HomePage() {
                     </tr>
                     <tr className="bg-navy text-parchment">
                       <td className="px-5 py-4 font-semibold">
-                        Total Fee (Inclusive of Admission)
+                        Total Payable (Admission + Course)
                       </td>
                       <td className="px-5 py-4 text-right font-serif text-[22px] font-semibold text-gold-bright">
                         {INSTITUTE.fees.totalFormatted}
