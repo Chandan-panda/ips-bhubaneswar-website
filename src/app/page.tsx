@@ -92,7 +92,7 @@ export default function HomePage() {
               </div>
 
               <h1 className="mt-5 font-serif text-[40px] font-semibold leading-[1.06] tracking-[-0.025em] text-navy sm:text-[52px] lg:text-[62px]">
-                Practical training for a{" "}
+                Job Oriented Practical training for a{" "}
                 <em className="font-normal italic text-clinical">
                   healthier tomorrow.
                 </em>
