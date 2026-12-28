@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-parchment: #f6f5f1;
+  --color-stone: #eceae2;
+  --color-surface: #ffffff;
+  --color-rule: #dbd8ce;
+  --color-rule-strong: #c5c0b3;
+  --color-ink: #1a1d21;
+  --color-ink-muted: #515862;
+  --color-navy: #0a2447;
+  --color-navy-deep: #061830;
+  --color-navy-soft: #123462;
+  --color-clinical: #165a8e;
+  --color-gold: #c69214;
+  --color-gold-bright: #d9a426;
+  --color-gold-tint: #faf3de;
+  --color-crimson: #b42318;
+  --color-whatsapp: #1a7f4b;
+
+  --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-serif: var(--font-newsreader), "Newsreader", Georgia, Cambria, serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #f6f5f1;
+    color: #1a1d21;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #f6f5f1;
+    color: #1a1d21;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    outline: 2px solid #165a8e;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Harmonized editorial color grading so photographs share one calm daylight tone */
+.editorial-photo {
+  filter: saturate(0.84) contrast(1.03) brightness(0.97);
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
+}
+
+.group:hover .editorial-photo {
+  transform: scale(1.025);
+  filter: saturate(0.94) contrast(1.04) brightness(0.99);
+}
+
+/* Crisp underline slide for editorial links */
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 1.5px;
+  background-color: #c69214;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.22s ease-out;
+}
+
+.nav-link:hover::after,
+.nav-link[aria-current="page"]::after {
+  transform: scaleX(1);
+}
+
+/* Subtle section entrance without distracting motion */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-editorial-in {
+  animation: fadeSlideUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-editorial-in,
+  .editorial-photo,
+  .nav-link::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Clean A4 print styling for /admission/form and /prospectus */
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-sheet {
+    border: 1px solid #0a2447 !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 14mm !important;
+    max-width: 100% !important;
+  }
+  .print-break-before {
+    break-before: page;
+  }
+}
